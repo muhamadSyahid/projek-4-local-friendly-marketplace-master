@@ -1,0 +1,6 @@
+[submodule "pade/projek-4-local-friendly-marketplace"]
+	path = pade/projek-4-local-friendly-marketplace
+	url = https://github.com/yajidms/projek-4-local-friendly-marketplace.git
+[submodule "pade/projek-4-local-friendly-marketplace-backend"]
+	path = pade/projek-4-local-friendly-marketplace-backend
+	url = https://github.com/muhamadSyahid/projek-4-local-friendly-marketplace-backend.git
